@@ -1,9 +1,9 @@
 ### Hi, I'm Subin 👋
 
-**Design-minded software engineer** · Software Engineering @ Kookmin University (Seoul) · graduating Feb 2028
+**Solutions-minded product builder** · Software Engineering @ Kookmin University (Seoul) · graduating Feb 2028
 J-1 intern visa holder — **available for a full-time internship in the US**
 
-I turn user problems into shipped products: mobile apps, AI pipelines, and the UX that ties them together — built fast with AI-assisted development.
+I work between users, designers, and engineers: I design the solution, set up the tools, and help the team ship with them.
 
 🌐 [Portfolio](https://jsubin2466.github.io) · 📄 [Résumé](https://jsubin2466.github.io/resume.pdf) · 💼 [LinkedIn](https://linkedin.com/in/suebin-jeon-414aa6434) · ✉️ jsubin2004@gmail.com
 
@@ -13,9 +13,9 @@ I turn user problems into shipped products: mobile apps, AI pipelines, and the U
 
 | Project | My role | Highlights |
 |---|---|---|
-| 🦦 **[Haedal](https://jsubin2466.github.io/#haedal)** — app for long-distance couples | Frontend Lead (UX-focused), 4-person team | Expo / React Native app shipping to iOS & Android in KR/EN · ~46% of 489 commits · 180 reviewed PRs |
-| 🍳 **[Pinch](https://applied-ai-five.vercel.app)** — trustworthy recipes from cooking shorts | Product Manager & Designer, 2-engineer team | Designed all 14 screens · LLM pipeline (GPT-4.1, Whisper) · ingredient recall 50.8% → 79.1% · [code](https://github.com/pbl-applied-ai/applied-ai) |
-| 🌉 **[DecisionBridge](https://jsubin2466.github.io/#decisionbridge)** — AWS handoff layer for self-driving test failures | Research Lead, 2-engineer team | Turns a failed simulation into a case the next engineer can replay · AWS · CARLA · Python |
+| 🌉 **[DecisionBridge](https://jsubin2466.github.io/#decisionbridge)** — AWS handoff layer for self-driving test failures | Research Lead & Solution Designer, 2-engineer team | AWS solutions-architect proposal to dSPACE · demo finds the failure moment (41.05 s) in a real CARLA run · AWS · Python |
+| 🍳 **[Pinch](https://applied-ai-five.vercel.app)** — trustworthy recipes from cooking shorts | Product Manager & Designer, 2-engineer team | Ingredient recall 50.8% → 79.1% at ~$0.01/video · PRD & all 14 screens · LLM pipeline (GPT-4.1, Whisper) · [code](https://github.com/pbl-applied-ai/applied-ai) |
+| 🦦 **[Haedal](https://jsubin2466.github.io/#haedal)** — app for long-distance couples | Frontend Lead (UX-focused), 4-person team | Shipped to iOS & Android in KR/EN · set up team docs and taught GitHub & Claude Code · ~46% of 489 commits |
 | 🚪 **[SkillGate](https://github.com/jsubin2466/hackerton)** — learn only the skills the job market asks for | Solo, 3-day hackathon | AI learning agent ranking skills by job-posting demand × your gap · Next.js · OpenAI API |
 
 #### Tools I use
@@ -24,6 +24,6 @@ I turn user problems into shipped products: mobile apps, AI pipelines, and the U
 
 #### Interested in
 
-Product & design engineering · AI-native tools · computer vision · VFX & film pipeline engineering
+Solutions architecture · product & design engineering · AI-native tools · computer vision · VFX & film pipeline engineering
 
 <sub>🇰🇷 Korean (native) · 🇺🇸 English</sub>
