@@ -1,7 +1,7 @@
 ### Hi, I'm Subin 👋
 
 **Design-minded software engineer** · Software Engineering @ Kookmin University (Seoul) · graduating Feb 2028
-J-1 intern visa holder — **available full-time in the US, Jan–Jun 2027**
+J-1 intern visa holder — **available for a full-time internship in the US**
 
 I turn user problems into shipped products: mobile apps, AI pipelines, and the UX that ties them together — built fast with AI-assisted development.
 
