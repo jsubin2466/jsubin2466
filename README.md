@@ -1,11 +1,11 @@
 ### Hi, I'm Subin 👋
 
-**Solutions-minded product builder** · Software Engineering @ Kookmin University (Seoul) · graduating Feb 2028
+**Solutions-minded product builder** · Software Engineering @ Kookmin University, South Korea · graduating Feb 2028
 J-1 intern visa holder — **available for a full-time internship in the US**
 
 I work between users, designers, and engineers: I design the solution, set up the tools, and help the team ship with them.
 
-🌐 [Portfolio](https://jsubin2466.github.io) · 📄 [Résumé](https://jsubin2466.github.io/resume.pdf) · 💼 [LinkedIn](https://linkedin.com/in/suebin-jeon-414aa6434) · ✉️ jsubin2004@gmail.com
+🌐 [Portfolio](https://jsubin2466.github.io) · 📄 [Résumé](https://jsubin2466.github.io/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/subin-jeon-414aa6434/) · ✉️ jsubin2004@gmail.com
 
 ---
 
@@ -15,8 +15,8 @@ I work between users, designers, and engineers: I design the solution, set up th
 |---|---|---|
 | 🌉 **[DecisionBridge](https://jsubin2466.github.io/#decisionbridge)** — AWS handoff layer for self-driving test failures | Research Lead & Solution Designer, 2-engineer team | AWS solutions-architect proposal to dSPACE · demo finds the failure moment (41.05 s) in a real CARLA run · AWS · Python |
 | 🍳 **[Pinch](https://applied-ai-five.vercel.app)** — trustworthy recipes from cooking shorts | Product Manager & Designer, 2-engineer team | Ingredient recall 50.8% → 79.1% at ~$0.01/video · PRD & all 14 screens · LLM pipeline (GPT-4.1, Whisper) · [code](https://github.com/pbl-applied-ai/applied-ai) |
-| 🦦 **[Haedal](https://jsubin2466.github.io/#haedal)** — app for long-distance couples | Frontend Lead (UX-focused), 4-person team | Shipped to iOS & Android in KR/EN · set up team docs and taught GitHub & Claude Code · ~46% of 489 commits |
-| 🚪 **[SkillGate](https://github.com/jsubin2466/hackerton)** — learn only the skills the job market asks for | Solo, 3-day hackathon | AI learning agent ranking skills by job-posting demand × your gap · Next.js · OpenAI API |
+| 🦦 **[Haedal](https://jsubin2466.github.io/#haedal)** — app for long-distance couples | Frontend Lead (UX-focused), 4-person team | Live on the [App Store](https://apps.apple.com/us/app/otter-half-couple-app/id6819965409) and [Google Play](https://play.google.com/store/apps/details?id=com.haedal.couple) in Korean & English · set up team docs and taught GitHub & Claude Code · ~46% of 489 commits |
+| 🚪 **[SkillGate](https://github.com/jsubin2466/hackaton_skillgate)** — learn only the skills the job market asks for | Solo, 3-day hackathon | AI learning agent ranking skills by job-posting demand × your gap · Next.js · OpenAI API |
 
 #### Tools I use
 
