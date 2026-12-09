@@ -1,7 +1,7 @@
 ### Hi, I'm Subin 👋
 
 **Solutions-minded product builder** · Software Engineering @ Kookmin University, South Korea · graduating Feb 2028
-J-1 intern visa holder — **available for a full-time internship in the US**
+Looking for a **product, solutions, or software engineering internship in the US**
 
 I work between users, designers, and engineers: I design the solution, set up the tools, and help the team ship with them.
 
